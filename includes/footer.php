@@ -1,0 +1,46 @@
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tentang Otolaris</h3>
+                    <p>Otolaris adalah platform jual beli motor bekas terpercaya di Indonesia. Kami menghubungkan penjual dan pembeli dengan aman dan mudah.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="/Capstone2/products.php">Cari Motor</a></li>
+                        <li><a href="/Capstone2/sell.php">Jual Motor</a></li>
+                        <li><a href="/Capstone2/how-it-works.php">Cara Kerja</a></li>
+                        <li><a href="/Capstone2/pricing.php">Harga</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Bantuan</h3>
+                    <ul>
+                        <li><a href="/Capstone2/faq.php">FAQ</a></li>
+                        <li><a href="/Capstone2/contact.php">Hubungi Kami</a></li>
+                        <li><a href="/Capstone2/terms.php">Syarat & Ketentuan</a></li>
+                        <li><a href="/Capstone2/privacy.php">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Ikuti Kami</h3>
+                    <ul>
+                        <li><a href="#">📘 Facebook</a></li>
+                        <li><a href="#">📷 Instagram</a></li>
+                        <li><a href="#">🐦 Twitter</a></li>
+                        <li><a href="#">📺 YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Otolaris. All rights reserved. Marketplace Motor Bekas Terpercaya.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
