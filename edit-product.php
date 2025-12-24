@@ -87,8 +87,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             
             $success = 'Produk berhasil diperbarui!';
+            // Close the previous result set before re-executing
+            if (isset($result) && $result) {
+                $result->free();
+            }
             // Refresh product data
             $stmt->execute();
+            $result = $stmt->get_result();
             $product = $result->fetch_assoc();
         } else {
             $error = 'Terjadi kesalahan saat memperbarui produk';
