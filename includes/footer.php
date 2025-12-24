@@ -9,20 +9,20 @@
                 <div class="footer-section">
                     <h3>Layanan</h3>
                     <ul>
-                        <li><a href="/Capstone2/products.php">Cari Motor</a></li>
-                        <li><a href="/Capstone2/sell.php">Jual Motor</a></li>
-                        <li><a href="/Capstone2/how-it-works.php">Cara Kerja</a></li>
-                        <li><a href="/Capstone2/pricing.php">Harga</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/products.php">Cari Motor</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/sell.php">Jual Motor</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/how-it-works.php">Cara Kerja</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/pricing.php">Harga</a></li>
                     </ul>
                 </div>
                 
                 <div class="footer-section">
                     <h3>Bantuan</h3>
                     <ul>
-                        <li><a href="/Capstone2/faq.php">FAQ</a></li>
-                        <li><a href="/Capstone2/contact.php">Hubungi Kami</a></li>
-                        <li><a href="/Capstone2/terms.php">Syarat & Ketentuan</a></li>
-                        <li><a href="/Capstone2/privacy.php">Kebijakan Privasi</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/faq.php">FAQ</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/contact.php">Hubungi Kami</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/terms.php">Syarat & Ketentuan</a></li>
+                        <li><a href="<?php echo BASE_URL; ?>/privacy.php">Kebijakan Privasi</a></li>
                     </ul>
                 </div>
                 

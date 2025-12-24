@@ -91,7 +91,7 @@ $recent_orders = $conn->query("SELECT o.*, u.username FROM orders o LEFT JOIN us
                         <?php while ($product = $recent_products->fetch_assoc()): ?>
                             <tr style="border-bottom: 1px solid var(--border-color);">
                                 <td style="padding: 12px;">
-                                    <a href="/Capstone2/product.php?id=<?php echo $product['id']; ?>" style="color: var(--text-primary); text-decoration: none; font-weight: 500;">
+                                    <a href="<?php echo BASE_URL . '/product.php?id=' . $product['id']; ?>" style="color: var(--text-primary); text-decoration: none; font-weight: 500;">
                                         <?php echo htmlspecialchars(substr($product['title'], 0, 30)) . (strlen($product['title']) > 30 ? '...' : ''); ?>
                                     </a>
                                 </td>

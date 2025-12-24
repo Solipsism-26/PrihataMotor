@@ -44,14 +44,14 @@ $items_result = $stmt_items->get_result();
 
 <div class="container" style="padding: 40px 20px;">
     <div class="action-buttons" style="margin-bottom: 20px;">
-        <a href="/Capstone2/profile.php?tab=orders" class="btn btn-outline">
+        <a href="<?php echo BASE_URL; ?>/profile.php?tab=orders" class="btn btn-outline">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="19" y1="12" x2="5" y2="12"></line>
                 <polyline points="12 19 5 12 12 5"></polyline>
             </svg>
             Kembali ke Pesanan
         </a>
-        <a href="/Capstone2/invoice.php?id=<?php echo $order_id; ?>" target="_blank" class="btn btn-primary">
+        <a href="<?php echo BASE_URL . '/invoice.php?id=' . $order_id; ?>" target="_blank" class="btn btn-primary">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
@@ -59,7 +59,7 @@ $items_result = $stmt_items->get_result();
             </svg>
             Lihat Invoice
         </a>
-        <a href="/Capstone2/download-invoice.php?id=<?php echo $order_id; ?>" class="btn btn-success">
+        <a href="<?php echo BASE_URL . '/download-invoice.php?id=' . $order_id; ?>" class="btn btn-success">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
@@ -199,7 +199,7 @@ $items_result = $stmt_items->get_result();
                 
                 <?php while ($item = $items_result->fetch_assoc()): ?>
                     <div style="display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--border-color);">
-                        <img src="<?php echo $item['image'] ? '/Capstone2/' . $item['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+                        <img src="<?php echo $item['image'] ? BASE_URL . '/' . $item['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                              alt="<?php echo htmlspecialchars($item['title']); ?>" 
                              style="width: 120px; height: 90px; object-fit: cover; border-radius: 8px;">
                         

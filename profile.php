@@ -166,7 +166,7 @@ $active_tab = $_GET['tab'] ?? 'profile';
             <div class="product-grid">
                 <?php while ($product = $products_result->fetch_assoc()): ?>
                     <div class="product-card">
-                        <img src="<?php echo $product['image'] ? '/Capstone2/' . $product['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+                        <img src="<?php echo $product['image'] ? BASE_URL . '/' . $product['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                              alt="<?php echo htmlspecialchars($product['title']); ?>" class="product-image">
                         <div class="product-info">
                             <div class="product-title"><?php echo htmlspecialchars($product['title']); ?></div>

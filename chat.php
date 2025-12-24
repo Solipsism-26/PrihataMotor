@@ -138,7 +138,7 @@ $other_user = $is_buyer ? $chat['seller_name'] : $chat['buyer_name'];
         <div style="display: flex; gap: 16px; align-items: center;">
             <a href="messages.php" class="btn btn-outline" style="padding: 8px 12px;">← Kembali</a>
             
-            <img src="<?php echo $chat['product_image'] ? '/Capstone2/' . $chat['product_image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+            <img src="<?php echo $chat['product_image'] ? BASE_URL . '/' . $chat['product_image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                  alt="Product" 
                  style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px;">
             

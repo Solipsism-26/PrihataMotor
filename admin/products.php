@@ -35,7 +35,7 @@ $result = $conn->query($sql);
 <div class="container" style="padding: 40px 20px;">
     <div class="flex-between mb-3">
         <h1>Kelola Produk</h1>
-        <a href="/Capstone2/sell.php" class="btn btn-primary">➕ Tambah Produk</a>
+        <a href="<?php echo BASE_URL; ?>/sell.php" class="btn btn-primary">➕ Tambah Produk</a>
     </div>
     
     <?php if ($message): ?>
@@ -63,11 +63,11 @@ $result = $conn->query($sql);
                     <?php while ($product = $result->fetch_assoc()): ?>
                         <tr style="border-bottom: 1px solid var(--border-color);">
                             <td style="padding: 12px;">
-                                <img src="<?php echo $product['image'] ? '/Capstone2/' . $product['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+                                <img src="<?php echo $product['image'] ? BASE_URL . '/' . $product['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                                      style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;">
                             </td>
                             <td style="padding: 12px;">
-                                <a href="/Capstone2/product.php?id=<?php echo $product['id']; ?>" style="color: var(--text-primary); text-decoration: none; font-weight: 600;">
+                                <a href="<?php echo BASE_URL . '/product.php?id=' . $product['id']; ?>" style="color: var(--text-primary); text-decoration: none; font-weight: 600;">
                                     <?php echo htmlspecialchars($product['title']); ?>
                                 </a>
                                 <?php if ($product['featured']): ?>

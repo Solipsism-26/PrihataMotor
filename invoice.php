@@ -675,7 +675,7 @@ $bank_accounts = BANK_ACCOUNTS;
                 </thead>
                 <tbody>
                     <?php foreach ($items as $item): 
-                        $image_path = !empty($item['image']) ? '/Capstone2/' . $item['image'] : '/Capstone2/assets/images/no-image.jpg';
+                        $image_path = !empty($item['image']) ? BASE_URL . '/' . $item['image'] : BASE_URL . '/assets/images/no-image.jpg';
                     ?>
                     <tr>
                         <td>

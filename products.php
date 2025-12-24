@@ -137,7 +137,7 @@ $brands_result = $conn->query($brands_sql);
                 <div class="product-grid">
                     <?php while ($product = $result->fetch_assoc()): ?>
                         <a href="product.php?id=<?php echo $product['id']; ?>" class="product-card">
-                            <img src="<?php echo $product['image'] ? '/Capstone2/' . $product['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" alt="<?php echo htmlspecialchars($product['title']); ?>" class="product-image">
+                            <img src="<?php echo $product['image'] ? BASE_URL . '/' . $product['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" alt="<?php echo htmlspecialchars($product['title']); ?>" class="product-image">
                             <div class="product-info">
                                 <div class="product-title"><?php echo htmlspecialchars($product['title']); ?></div>
                                 <div class="product-price"><?php echo formatPrice($product['price']); ?></div>

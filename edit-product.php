@@ -245,7 +245,7 @@ $images_result = $stmt_images->get_result();
                     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px;">
                         <?php while ($img = $images_result->fetch_assoc()): ?>
                             <div style="position: relative;">
-                                <img src="/Capstone2/<?php echo $img['image_path']; ?>" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px;">
+                                <img src="<?php echo BASE_URL . '/' . $img['image_path']; ?>" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px;">
                                 <?php if ($img['is_primary']): ?>
                                     <span class="badge badge-featured" style="position: absolute; top: 8px; left: 8px;">Utama</span>
                                 <?php endif; ?>

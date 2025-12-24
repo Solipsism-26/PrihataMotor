@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/database.php';
 require_once __DIR__ . '/functions.php';
+require_once __DIR__ . '/../config/settings.php';
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -8,7 +9,7 @@ require_once __DIR__ . '/functions.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Otolaris - Marketplace Motor Bekas</title>
-    <link rel="stylesheet" href="/Capstone2/assets/css/style.css">
+    <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/css/style.css">
 </head>
 <body>
     <header class="header">
@@ -24,12 +25,12 @@ require_once __DIR__ . '/functions.php';
         <div class="header-main">
             <div class="container">
                 <nav class="navbar">
-                    <a href="/Capstone2/index.php" class="logo">
+                    <a href="<?php echo BASE_URL; ?>/index.php" class="logo">
                         🏍️ Otolaris
                     </a>
                     
                     <div class="search-bar">
-                        <form action="/Capstone2/products.php" method="GET">
+                        <form action="<?php echo BASE_URL; ?>/products.php" method="GET">
                             <input type="text" name="search" placeholder="Cari motor impianmu..." value="<?php echo isset($_GET['search']) ? htmlspecialchars($_GET['search']) : ''; ?>">
                             <button type="submit" class="search-btn">🔍 Cari</button>
                         </form>
@@ -55,9 +56,9 @@ require_once __DIR__ . '/functions.php';
                             $conn_header->close();
                             ?>
                             <?php if (isAdmin()): ?>
-                                <a href="/Capstone2/admin/dashboard.php">⚙️ Dashboard</a>
+                                <a href="<?php echo BASE_URL; ?>/admin/dashboard.php">⚙️ Dashboard</a>
                             <?php endif; ?>
-                            <a href="/Capstone2/messages.php" style="position: relative;">
+                            <a href="<?php echo BASE_URL; ?>/messages.php" style="position: relative;">
                                 💬 Pesan
                                 <?php if ($total_unread_header > 0): ?>
                                     <span style="position: absolute; top: -8px; right: -8px; background: #FF5252; color: white; border-radius: 10px; padding: 2px 6px; font-size: 11px; font-weight: bold;">
@@ -65,12 +66,12 @@ require_once __DIR__ . '/functions.php';
                                     </span>
                                 <?php endif; ?>
                             </a>
-                            <a href="/Capstone2/cart.php">🛒 Keranjang</a>
-                            <a href="/Capstone2/profile.php">👤 <?php echo htmlspecialchars($_SESSION['username']); ?></a>
-                            <a href="/Capstone2/logout.php">🚪 Keluar</a>
+                            <a href="<?php echo BASE_URL; ?>/cart.php">🛒 Keranjang</a>
+                            <a href="<?php echo BASE_URL; ?>/profile.php">👤 <?php echo htmlspecialchars($_SESSION['username']); ?></a>
+                            <a href="<?php echo BASE_URL; ?>/logout.php">🚪 Keluar</a>
                         <?php else: ?>
-                            <a href="/Capstone2/login.php" class="btn btn-outline">Masuk</a>
-                            <a href="/Capstone2/register.php" class="btn btn-primary">Daftar</a>
+                            <a href="<?php echo BASE_URL; ?>/login.php" class="btn btn-outline">Masuk</a>
+                            <a href="<?php echo BASE_URL; ?>/register.php" class="btn btn-primary">Daftar</a>
                         <?php endif; ?>
                     </div>
                 </nav>

@@ -1,5 +1,6 @@
 <?php
 // Helper functions
+require_once __DIR__ . '/../config/settings.php';
 
 function isLoggedIn() {
     return isset($_SESSION['user_id']);
@@ -11,14 +12,14 @@ function isAdmin() {
 
 function requireLogin() {
     if (!isLoggedIn()) {
-        header('Location: /Capstone2/login.php');
+        header('Location: ' . BASE_URL . '/login.php');
         exit();
     }
 }
 
 function requireAdmin() {
     if (!isAdmin()) {
-        header('Location: /Capstone2/index.php');
+        header('Location: ' . BASE_URL . '/index.php');
         exit();
     }
 }

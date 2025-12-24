@@ -70,7 +70,7 @@ $total_unread = $unread_result['total_unread'] ?? 0;
                    onmouseout="this.style.background='white'">
                     
                     <!-- Product Image -->
-                    <img src="<?php echo $chat['product_image'] ? '/Capstone2/' . $chat['product_image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+                    <img src="<?php echo $chat['product_image'] ? BASE_URL . '/' . $chat['product_image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                          alt="Product" 
                          style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px;">
                     

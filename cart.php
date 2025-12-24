@@ -43,7 +43,7 @@ while ($item = $result->fetch_assoc()) {
                 <?php foreach ($items as $item): ?>
                     <div class="card mb-2">
                         <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 20px; align-items: center;">
-                            <img src="<?php echo $item['image'] ? '/Capstone2/' . $item['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" 
+                            <img src="<?php echo $item['image'] ? BASE_URL . '/' . $item['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" 
                                  alt="<?php echo htmlspecialchars($item['title']); ?>" 
                                  style="width: 120px; height: 90px; object-fit: cover; border-radius: 8px;">
                             

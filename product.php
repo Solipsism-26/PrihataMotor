@@ -58,7 +58,7 @@ $similar_result = $stmt_similar->get_result();
             <div class="card">
                 <?php if ($images_result->num_rows > 0): ?>
                     <?php $first_image = $images_result->fetch_assoc(); ?>
-                    <img src="/Capstone2/<?php echo $first_image['image_path']; ?>" alt="<?php echo htmlspecialchars($product['title']); ?>" style="width: 100%; border-radius: 8px; margin-bottom: 16px;">
+                    <img src="<?php echo BASE_URL . '/' . $first_image['image_path']; ?>" alt="<?php echo htmlspecialchars($product['title']); ?>" style="width: 100%; border-radius: 8px; margin-bottom: 16px;">
                     
                     <?php if ($images_result->num_rows > 0): ?>
                         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px;">
@@ -66,12 +66,12 @@ $similar_result = $stmt_similar->get_result();
                             $images_result->data_seek(0);
                             while ($img = $images_result->fetch_assoc()): 
                             ?>
-                                <img src="/Capstone2/<?php echo $img['image_path']; ?>" alt="Product" style="width: 100%; height: 80px; object-fit: cover; border-radius: 4px; cursor: pointer;">
+                                <img src="<?php echo BASE_URL . '/' . $img['image_path']; ?>" alt="Product" style="width: 100%; height: 80px; object-fit: cover; border-radius: 4px; cursor: pointer;">
                             <?php endwhile; ?>
                         </div>
                     <?php endif; ?>
                 <?php else: ?>
-                    <img src="/Capstone2/assets/images/no-image.jpg" alt="No image" style="width: 100%; border-radius: 8px;">
+                    <img src="<?php echo BASE_URL; ?>/assets/images/no-image.jpg" alt="No image" style="width: 100%; border-radius: 8px;">
                 <?php endif; ?>
             </div>
             
@@ -198,7 +198,7 @@ $similar_result = $stmt_similar->get_result();
             <div class="product-grid">
                 <?php while ($similar = $similar_result->fetch_assoc()): ?>
                     <a href="product.php?id=<?php echo $similar['id']; ?>" class="product-card">
-                        <img src="<?php echo $similar['image'] ? '/Capstone2/' . $similar['image'] : '/Capstone2/assets/images/no-image.jpg'; ?>" alt="<?php echo htmlspecialchars($similar['title']); ?>" class="product-image">
+                        <img src="<?php echo $similar['image'] ? BASE_URL . '/' . $similar['image'] : BASE_URL . '/assets/images/no-image.jpg'; ?>" alt="<?php echo htmlspecialchars($similar['title']); ?>" class="product-image">
                         <div class="product-info">
                             <div class="product-title"><?php echo htmlspecialchars($similar['title']); ?></div>
                             <div class="product-price"><?php echo formatPrice($similar['price']); ?></div>
