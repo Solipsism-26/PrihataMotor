@@ -157,22 +157,9 @@ $items_result = $stmt_items->get_result();
                     Dibuat pada <?php echo date('d M Y, H:i', strtotime($order['created_at'])); ?>
                 </div>
             </div>
-            <div style="display: flex; gap: 10px; align-items: flex-start;">
-                <a href="invoice.php?id=<?php echo $order_id; ?>" target="_blank" class="btn" style="background: var(--primary-color); color: white; padding: 10px 15px; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                        <polyline points="7 10 12 15 17 10"></polyline>
-                        <line x1="12" y1="15" x2="12" y2="3"></line>
-                    </svg>
-                    Download Invoice
-                </a>
-            <span class="badge" style="background: <?php 
-                echo $order['status'] === 'completed' ? 'var(--success)' : 
-                     ($order['status'] === 'pending' ? 'var(--warning)' : 
-                     ($order['status'] === 'processing' ? 'var(--primary-color)' : 'var(--text-secondary)')); 
-            ?>; color: white; padding: 12px 24px; font-size: 16px;">
-                <?php echo strtoupper($order['status']); ?>
-            </span>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <!-- status badge removed per user request -->
+            </div>
         </div>
         
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 20px; background: var(--background); border-radius: 8px;">

@@ -18,7 +18,8 @@ $order_id = intval($_GET['id']);
 $conn = getDBConnection();
 
 // Get order details with user information
-$sql = "SELECT o.*, u.full_name, u.email, u.phone, u.address, u.city, u.province, u.postal_code,
+$sql = "SELECT o.*, u.full_name, u.email, u.phone, u.address,
+           '' AS city, '' AS province, '' AS postal_code,
                u2.full_name as seller_name, u2.phone as seller_phone, u2.email as seller_email
         FROM orders o
         LEFT JOIN users u ON o.user_id = u.id
@@ -42,7 +43,7 @@ $order = $result->fetch_assoc();
 $invoice_number = INVOICE_PREFIX . str_pad($order_id, 6, '0', STR_PAD_LEFT);
 
 // Get order items with product details
-$items_sql = "SELECT oi.*, p.title, p.brand, p.model, p.year, p.price, p.condition as product_condition,
+$items_sql = "SELECT oi.*, p.title, p.brand, p.model, p.year, p.price, p.condition_status as product_condition,
               (SELECT image_path FROM product_images WHERE product_id = p.id AND is_primary = 1 LIMIT 1) as image
               FROM order_items oi
               LEFT JOIN products p ON oi.product_id = p.id
@@ -180,9 +181,11 @@ $bank_accounts = BANK_ACCOUNTS;
         .header {
             display: flex;
             justify-content: space-between;
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 2px solid var(--light-gray);
+            align-items: flex-start;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            gap: 20px;
         }
         
         .logo-section {
@@ -212,7 +215,13 @@ $bank_accounts = BANK_ACCOUNTS;
         }
         
         .invoice-header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
             text-align: right;
+            gap: 6px;
+            padding-top: 6px;
+            min-width: 220px;
         }
         
         .invoice-title {
@@ -223,20 +232,24 @@ $bank_accounts = BANK_ACCOUNTS;
         }
         
         .invoice-number {
-            font-size: 14px;
-            color: var(--gray);
-            margin-bottom: 15px;
-            display: block;
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin: 0;
+            letter-spacing: 0.06em;
         }
         
         .status-badge {
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 12px;
+            border-radius: 12px;
+            font-size: 13px;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.5px;
+            min-width: 110px;
+            text-align: center;
         }
         
         .status-completed { background: #d1fae5; color: #065f46; }
@@ -246,25 +259,31 @@ $bank_accounts = BANK_ACCOUNTS;
         
         /* Invoice Info */
         .invoice-info {
+            max-width: 980px;
+            margin: 18px auto 34px;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            margin-bottom: 40px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            padding: 18px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
         }
         
         .info-box {
-            background: #f8fafc;
-            border-radius: var(--radius);
-            padding: 20px;
-            border: 1px solid var(--light-gray);
+            background: transparent;
+            border-radius: 6px;
+            padding: 6px 8px;
+            border: none;
         }
         
         .info-box h3 {
-            font-size: 16px;
-            color: var(--dark);
-            margin-bottom: 15px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--light-gray);
+            font-size: 15px;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: none;
             display: flex;
             align-items: center;
             gap: 8px;
@@ -510,6 +529,7 @@ $bank_accounts = BANK_ACCOUNTS;
             }
             
             .invoice-header {
+                align-items: flex-start;
                 text-align: left;
             }
             
@@ -575,10 +595,7 @@ $bank_accounts = BANK_ACCOUNTS;
             
             <div class="invoice-header">
                 <h1 class="invoice-title">INVOICE</h1>
-                <span class="invoice-number"><?php echo $invoice_number; ?></span>
-                <div class="status-badge <?php echo $status_class; ?>">
-                    <?php echo strtoupper($order['status']); ?>
-                </div>
+                    <span class="invoice-number"><?php echo $invoice_number; ?></span>
             </div>
         </header>
         

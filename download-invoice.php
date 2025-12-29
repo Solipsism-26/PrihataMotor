@@ -48,7 +48,7 @@ $order = $result->fetch_assoc();
 $invoice_number = INVOICE_PREFIX . str_pad($order_id, 6, '0', STR_PAD_LEFT);
 
 // Get order items with product details
-$items_sql = "SELECT oi.*, p.title, p.brand, p.model, p.year, p.price, p.condition as product_condition
+$items_sql = "SELECT oi.*, p.title, p.brand, p.model, p.year, p.price, p.condition_status as product_condition
               FROM order_items oi
               LEFT JOIN products p ON oi.product_id = p.id
               WHERE oi.order_id = ?";
