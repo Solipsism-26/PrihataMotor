@@ -3,7 +3,18 @@ session_start();
 require_once 'config/settings.php';
 require_once 'config/database.php';
 require_once 'includes/functions.php';
-require_once 'vendor/autoload.php';
+
+// Check composer autoload (TCPDF dependency)
+$vendorAutoload = __DIR__ . '/vendor/autoload.php';
+if (!file_exists($vendorAutoload)) {
+    http_response_code(500);
+    echo '<h2>Dependencies belum terinstal</h2>';
+    echo '<p>Library pihak ketiga (mis. TCPDF) belum ditemukan. Jalankan <code>composer install</code> di folder proyek untuk menginstal dependencies.</p>';
+    echo '<p>Jika belum memiliki Composer di Windows, ikuti: <a href="https://getcomposer.org/download/">https://getcomposer.org/download/</a></p>';
+    exit();
+}
+
+require_once $vendorAutoload;
 
 if (!isset($_SESSION['user_id'])) {
     header('Location: login.php?redirect=' . urlencode($_SERVER['REQUEST_URI']));

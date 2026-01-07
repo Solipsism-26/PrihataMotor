@@ -1,4 +1,4 @@
-# Otolaris - Marketplace Motor Bekas
+# Prihata Motor - Marketplace Motor Bekas
 
 Sistem Informasi Marketplace Jual Beli Motor Bekas Berbasis Web dengan tema warna biru yang modern dan profesional.
 
@@ -198,4 +198,4 @@ Dikembangkan menggunakan metode Waterfall untuk Sistem Informasi Marketplace Mot
 
 ---
 
-**Otolaris** - Jual Beli Motor Bekas Terpercaya 🏍️
+**Prihata Motor** - Jual Beli Motor Bekas Terpercaya 🏍️

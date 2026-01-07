@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <div class="container" style="padding: 60px 20px;">
     <div class="card" style="max-width: 500px; margin: 0 auto;">
-        <h2 class="text-center mb-3">Masuk ke Otolaris</h2>
+        <h2 class="text-center mb-3">Masuk ke Prihata Motor</h2>
         <p class="text-center mb-3" style="color: var(--text-secondary);">Selamat datang kembali! Silakan masuk ke akun Anda.</p>
         
         <?php if ($error): ?>

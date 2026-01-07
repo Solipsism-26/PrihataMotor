@@ -1,7 +1,7 @@
 <?php
 /**
  * Application Settings
- * Central configuration for Otolaris
+ * Central configuration for Prihata Motor
  */
 
 // Display Settings
@@ -17,7 +17,7 @@ define('ALLOWED_IMAGE_TYPES', ['image/jpeg', 'image/png', 'image/gif', 'image/we
 define('MAX_PRODUCT_IMAGES', 5);
 
 // Site Information
-define('SITE_NAME', 'Otolaris');
+define('SITE_NAME', 'Prihata Motor');
 define('SITE_TAGLINE', 'Marketplace Motor Bekas Terpercaya');
 define('SITE_URL', 'https://otolaris.com');
 define('CONTACT_EMAIL', 'info@otolaris.com');
@@ -31,7 +31,7 @@ define('SOCIAL_TWITTER', 'https://twitter.com/otolaris');
 
 // Business Information
 define('BUSINESS_NPWP', '01.234.567.8-912.345');
-define('BUSINESS_OWNER', 'PT Otolaris Indonesia');
+define('BUSINESS_OWNER', 'PT Prihata Motor Indonesia');
 
 // Invoice Settings
 define('INVOICE_PREFIX', 'INV-OTL-');
@@ -42,13 +42,13 @@ define('BANK_ACCOUNTS', [
     [
         'bank' => 'BCA',
         'account_number' => '1234 5678 9012',
-        'account_name' => 'PT Otolaris Indonesia',
+        'account_name' => 'PT Prihata Motor Indonesia',
         'branch' => 'KCU Sudirman Jakarta'
     ],
     [
         'bank' => 'Mandiri',
         'account_number' => '9876 5432 1098',
-        'account_name' => 'PT Otolaris Indonesia',
+        'account_name' => 'PT Prihata Motor Indonesia',
         'branch' => 'KC Thamrin Jakarta'
     ]
 ]);

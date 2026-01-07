@@ -43,8 +43,8 @@ $items_result = $stmt_items->get_result();
     <div class="card" style="max-width: 700px; margin: 0 auto; text-align: center;">
         <div style="font-size: 80px; color: var(--success); margin-bottom: 20px;">✓</div>
         <h1 style="color: var(--success); margin-bottom: 12px;">Pesanan Berhasil!</h1>
-        <p style="font-size: 18px; color: var(--text-secondary); margin-bottom: 32px;">
-            <p>Terima kasih telah berbelanja di Otolaris</p>
+            <p style="font-size: 18px; color: var(--text-secondary); margin-bottom: 32px;">
+            <p>Terima kasih telah berbelanja di Prihata Motor</p>
         </p>
         
         <div style="background: var(--background); padding: 24px; border-radius: 12px; margin-bottom: 32px; text-align: left;">

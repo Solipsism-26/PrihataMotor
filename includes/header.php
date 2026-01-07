@@ -8,7 +8,7 @@ require_once __DIR__ . '/../config/settings.php';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Otolaris - Marketplace Motor Bekas</title>
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Prihata Motor - Marketplace Motor Bekas</title>
     <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/css/style.css">
 </head>
 <body>
@@ -25,8 +25,8 @@ require_once __DIR__ . '/../config/settings.php';
         <div class="header-main">
             <div class="container">
                 <nav class="navbar">
-                    <a href="<?php echo BASE_URL; ?>/index.php" class="logo">
-                        🏍️ Otolaris
+                        <a href="<?php echo BASE_URL; ?>/index.php" class="logo">
+                        🏍️ Prihata Motor
                     </a>
                     
                     <div class="search-bar">

@@ -32,7 +32,7 @@ $categories_result = $conn->query($categories_sql);
 <!-- Hero Section -->
 <section class="hero">
     <div class="container">
-        <h1>Temukan Motor Impianmu di Otolaris</h1>
+        <h1>Temukan Motor Impianmu di Prihata Motor</h1>
         <p>Platform jual beli motor bekas terpercaya dengan ribuan pilihan motor berkualitas</p>
         <div class="mt-3">
             <a href="products.php" class="btn btn-primary" style="font-size: 18px; padding: 14px 32px;">🔍 Jelajahi Motor</a>

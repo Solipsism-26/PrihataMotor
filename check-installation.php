@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Installation Check - Otolaris</title>
+    <title>Installation Check - Prihata Motor</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', sans-serif; background: #f0f3f7; padding: 40px 20px; }
@@ -22,7 +22,7 @@
 <body>
     <div class="container">
         <div class="card">
-            <h1>🔍 Otolaris Installation Check</h1>
+            <h1>🔍 Prihata Motor Installation Check</h1>
             <p style="color: #6D7588; margin-bottom: 30px;">Memeriksa kelengkapan instalasi...</p>
             
             <?php
@@ -150,7 +150,7 @@
         </div>
         
         <div style="text-align: center; color: #6D7588; margin-top: 20px;">
-            <p>Otolaris v1.0 - Installation Checker</p>
+            <p>Prihata Motor v1.0 - Installation Checker</p>
         </div>
     </div>
 </body>

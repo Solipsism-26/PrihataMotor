@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="container" style="padding: 60px 20px;">
     <div class="card" style="max-width: 600px; margin: 0 auto;">
         <h2 class="text-center mb-3">Daftar Akun Baru</h2>
-        <p class="text-center mb-3" style="color: var(--text-secondary);">Bergabunglah dengan Otolaris untuk mulai jual beli motor bekas.</p>
+        <p class="text-center mb-3" style="color: var(--text-secondary);">Bergabunglah dengan Prihata Motor untuk mulai jual beli motor bekas.</p>
         
         <?php if ($error): ?>
             <div class="alert alert-danger">

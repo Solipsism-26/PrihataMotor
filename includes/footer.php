@@ -2,8 +2,8 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>Tentang Otolaris</h3>
-                    <p>Otolaris adalah platform jual beli motor bekas terpercaya di Indonesia. Kami menghubungkan penjual dan pembeli dengan aman dan mudah.</p>
+                    <h3>Tentang Prihata Motor</h3>
+                    <p>Prihata Motor adalah platform jual beli motor bekas terpercaya di Indonesia. Kami menghubungkan penjual dan pembeli dengan aman dan mudah.</p>
                 </div>
                 
                 <div class="footer-section">
@@ -38,7 +38,7 @@
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; 2024 Otolaris. All rights reserved. Marketplace Motor Bekas Terpercaya.</p>
+                <p>&copy; 2024 Prihata Motor. All rights reserved. Marketplace Motor Bekas Terpercaya.</p>
             </div>
         </div>
     </footer>
